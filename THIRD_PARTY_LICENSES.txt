@@ -4,7 +4,7 @@
 
 - **Cats:** "Tabby Cat" by Grab3D, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (public domain dedication). Source: <https://grab3d.com/models/animals/cat/>, license: <https://grab3d.com/dl/cat/LICENSE.txt>.
   - Grab3D's source mesh and textures were AI-assisted (Meshy), then finished in Blender by Grab3D.
-  - For Hajimi, the topology and UVs were rebuilt, and the six coats, skeleton, skin weights, face morphs, accessories, motion and portraits were made new.
+  - For Hajimi, the topology and UVs were rebuilt, and the six coats, skeleton, skin weights, face morphs, accessories, motion and portraits were made new. Mr. Mao’s brown tabby coat was then repainted over the same tabby pattern.
   - Details: `public/assets/cats/CREDITS.txt`.
 - **Clover Court, accessories, poses and motion:** made for Hajimi. The storefronts, pavement, props and sparrows in Clover Court are original.
 - **The Supper Bell:** original story, dialogue and journal, illustrated postal stamps, blue supper knots and waterfront scenery made for Clover Court. Postcard photos come from the player's own view of the game.
@@ -13,6 +13,7 @@
 - **Hook-a-Fish:** the illustrated toy fish pond, magnetic crane, prize cards and three animal balloons were made for Honeybell Fair.
 - **Street Piano:** the painted instrument, canary, Songbird stamp, synthesized piano sound and four tunes (*Morning Paws*, *Canal Waltz*, *Night Market* and *Lucky Goldfish*) were made for Hajimi.
 - **Uptown, the night and Open-Mic Fight:** the streets, Larkspur School, Tangle Lanes, Ginkgo Park and its Sunken Court, Dawn Market, Goldfish Street, the Skyway and its traffic, the townsfolk, the night sky and lamps, the finisher effects and the Open-Mic arena are built in code for Hajimi.
+- **Finishers:** every knockout scene, its props, its sound lettering and its sounds were drawn and written for Hajimi.
 - **App icons and link card:** the cat-face icons were drawn for Hajimi. The picture a shared link shows is a view of Clover Court from the game, with the title set over it.
 - **Cat voices:** recordings of real cats, released by their authors under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) or into the public domain. For Hajimi they were cut, cleaned of background noise and matched in loudness, and each cat plays them at its own pitch.
   - Yowls, two of the cries, a hiss and a growl, and the Open-Mic sparring cat's shouts: [Angry Cat](https://freesound.org/people/Kinoton/sounds/656619/) by Kinoton.
@@ -22,7 +23,9 @@
   - Meows: [Cat Meow1](https://freesound.org/people/steffcaffrey/sounds/262312/) by steffcaffrey, [cat meow short](https://freesound.org/people/skymary/sounds/412017/) by skymary and [Cat meow 1](https://freesound.org/people/MBPL/sounds/668817/) by MBPL.
   - Chirps and trills: Cat trill [2](https://freesound.org/people/MBPL/sounds/668821/), [3](https://freesound.org/people/MBPL/sounds/668820/), [4](https://freesound.org/people/MBPL/sounds/668825/), [5](https://freesound.org/people/MBPL/sounds/668824/) and [6](https://freesound.org/people/MBPL/sounds/668823/) by MBPL.
   - Purrs: [Whiskers' purr](https://commons.wikimedia.org/wiki/File:Whiskers%27_purr_edit.ogg) by Adam Cuerden, edited by X!.
-- **Other sound:** the music, district soundscapes, Supper Bell calls and every other effect are synthesized in the browser with the Web Audio API. The player's own recordings (Open-Mic voices, replays and saved videos, low-health music) stay on the player's device.
+- **The dying music:** “When you die”, from the Hajimi Theme, made for Hajimi.
+- **The farewell:** the ghost cat with its wings and halo, the town, sky, planet, moon and void it drifts through, and its lines were made for Hajimi.
+- **Other sound:** the rest of the music, district soundscapes, Supper Bell calls and every other effect are synthesized in the browser with the Web Audio API. The player's own recordings (Open-Mic voices, replays and saved videos, low-health music) stay on the player's device.
 
 ## Software
 
