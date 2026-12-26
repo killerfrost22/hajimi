@@ -1,0 +1,1 @@
+function e(e){let t=e=>{e.detail>0&&e.stopPropagation()};e.addEventListener(`click`,t,!0),e.addEventListener(`pointerdown`,()=>e.removeEventListener(`click`,t,!0),{capture:!0,once:!0})}export{e as t};
