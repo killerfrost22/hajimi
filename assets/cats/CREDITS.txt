@@ -1,0 +1,8 @@
+Hajimi — cat models, fur and portraits
+
+Source: “Tabby Cat” by Grab3D, CC0 1.0 Universal (public domain dedication).
+https://grab3d.com/models/animals/cat/
+https://grab3d.com/dl/cat/LICENSE.txt
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The source mesh and textures were AI-assisted (Meshy) and finished in Blender by Grab3D. For Hajimi: rebuilt topology, UVs, six painted coats, skeleton, skin weights, face morphs, accessories, motion and portraits. No source video is included in the runtime assets.

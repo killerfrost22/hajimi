@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="Clover Court: roam a canal town as a cat. Find out why the supper bell went quiet, fight for territory and explore with friends." />
+    <meta name="theme-color" content="#173b39" />
+    <!-- A dark page: the browser's own scrollbars, checkboxes and pickers follow. -->
+    <meta name="color-scheme" content="dark" />
+    <title>Clover Court · Hajimi</title>
+    <!-- The page's own address and what a chat or a feed shows for a shared link. These need whole addresses: the build
+         fills in the Pages site it is published to (scripts/pages.mjs). -->
+    <link rel="canonical" href="https://twoturtles-studio.github.io/hajimi/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Hajimi" />
+    <meta property="og:title" content="Clover Court · Hajimi" />
+    <meta property="og:description" content="Roam a canal town as a cat: solve the supper bell mystery, stare down rivals and explore with friends. Free in your browser." />
+    <meta property="og:url" content="https://twoturtles-studio.github.io/hajimi/" />
+    <meta property="og:image" content="https://twoturtles-studio.github.io/hajimi/social.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Two cats meet on the clover mosaic in front of the bakery in Clover Court." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!-- Added to a phone's home screen, the game opens without the browser around it. -->
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./icons/icon-180.png" />
+    <meta name="apple-mobile-web-app-title" content="Hajimi" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23f9b545' d='M3 5l9 5h8l9-5v15C29 34 3 34 3 20Z'/%3E%3Cpath stroke='%23173b39' stroke-width='3' d='M10 15v5m12-5v5'/%3E%3C/svg%3E" />
+    <style>html,body{background:#133637;width:100%;height:100%;margin:0;font:16px system-ui,sans-serif;overflow:hidden}#stage,#ui{touch-action:none;width:100%;height:100%;position:fixed;inset:0}#stage{display:block}#arrival{z-index:1;color:#fff5d9;text-align:center;background:radial-gradient(at 50% 40%,#25625a,#123536 74%);align-content:center;justify-items:center;gap:clamp(6px,1.7vh,18px);padding:0 6vw;display:grid;position:fixed;inset:0}#arrival strong{letter-spacing:-.055em;text-shadow:0 .065em #122e32;font:950 clamp(34px,8vw,72px)/1 Arial Rounded MT Bold,system-ui,sans-serif}#arrival svg{max-width:64vw;height:clamp(72px,26vh,190px)}#arrival em{color:#ffcf7a;letter-spacing:.24em;text-transform:uppercase;margin-top:-.2em;font:850 clamp(12px,2.4vw,16px)/1 system-ui,sans-serif}#arrival small{color:#b7ecde;max-width:30em;font:650 clamp(12px,2.3vw,15px)/1.5 system-ui,sans-serif}#arrival progress{accent-color:#ffc35c;appearance:none;background:#0d302f;border:0;border-radius:9px;width:min(244px,63vw);height:7px;overflow:hidden}#arrival progress::-webkit-progress-bar{background:#0d302f}#arrival progress::-webkit-progress-value{background:#ffc35c;border-radius:9px}#arrival progress::-moz-progress-bar{background:#ffc35c;border-radius:9px}#arrival progress:indeterminate{background:linear-gradient(90deg,#0d302f 35%,#5f7f5a 50%,#0d302f 65%) 100% 0/300% 100%;animation:1.4s ease-in-out infinite arrival-glint}#arrival progress:indeterminate::-webkit-progress-bar{background:0 0}#arrival progress:indeterminate::-moz-progress-bar{background:0 0}@keyframes arrival-glint{to{background-position:0 0}}#arrival output{color:#b7ecde;font-variant-numeric:tabular-nums;margin-top:-.5em;font:750 12px/1 system-ui,sans-serif}#arrival a{color:#0d2526;background:#ffc35c;border-radius:15px;padding:13px 26px;font:850 16px/1.1 system-ui,sans-serif;text-decoration:none}#arrival a:hover{background:#ffd27e}#arrival a:focus-visible{outline-offset:3px;outline:3px solid #fff5d9}#arrival [hidden]{display:none}#arrival.is-leaving{opacity:0;pointer-events:none;transition:opacity .6s}#arrival.is-notice strong{letter-spacing:-.03em;max-width:16em;font-size:clamp(25px,5.4vw,42px);line-height:1.12}#arrival.is-notice :is(em,progress,output){display:none}@media (prefers-reduced-motion:reduce){#arrival.is-leaving{transition:none}#arrival progress:indeterminate{animation:none}}</style>
+    <noscript><style>#arrival :is(small,progress,output){display:none}</style></noscript>
+    <script type="module" crossorigin src="./assets/index-DgABnv6p.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-C80fpytW.css">
+  </head>
+  <body>
+    <canvas id="stage" aria-hidden="true"></canvas>
+    <main id="ui">
+      <div id="arrival" role="status">
+        <svg viewBox="0 0 290 189" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="dawn" x2="0" y2="1"><stop stop-color="#ff8564"/><stop offset="1" stop-color="#ffdc82"/></linearGradient>
+            <clipPath id="bay"><circle cx="145" cy="95" r="87"/></clipPath>
+          </defs>
+          <g clip-path="url(#bay)">
+            <path fill="url(#dawn)" d="M54 4h181v160H54z"/>
+            <circle fill="#fff1b8" cx="175" cy="88" r="38"/>
+            <path fill="#ba6465" d="M49 104V71h27v17h10V60h11V47h10v19h6v27h28v13H49Zm136 3V90h10V79h18V52h11v19h16v36Z"/>
+            <path fill="#267e7e" d="M50 104h191v80H50z"/>
+            <path stroke="#a2dcc1" stroke-width="3" stroke-linecap="round" d="M83 115h18m109 8h6m-65-11h41m-29 9h28m-19 9h11"/>
+            <path fill="#123536" d="M41 150h208v40H41z"/>
+            <path stroke="#123536" stroke-width="7" d="M83 128v34m104-30v29m15-20v16"/>
+            <g fill="#ffab43" stroke="#123536" stroke-width="5" stroke-linejoin="round">
+              <path d="M139 146c34 0 19 21 36 16s13-30 28-29c14 1 10 47-29 46-20 0-35-12-44-24Z"/>
+              <path d="M107 153c-11-23-2-40 6-50-16-5-20-23-13-37l-2-24 20 13c9-2 18-2 27 0l20-13-1 26c7 19-4 32-16 36 9 11 14 32 6 49Z"/>
+            </g>
+            <path fill="#c75f31" d="M117 57q13-3 25 0l-4 12-5-7-5 16-5-16-4 7Zm-11 65 13 5-15 4m50-10-20 6 21 5m20 32 8 12 7-3-9-12"/>
+            <path stroke="#d44443" stroke-width="9" stroke-linecap="round" d="M111 106q21 7 39-1"/>
+            <path fill="#ffe9a6" d="m149 109 16 4-9 11z"/>
+          </g>
+          <path stroke="#fff3c3" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" d="M163 34q9-1 12 6 4-10 15-11m6 23q7 0 10 5 4-7 11-8"/>
+          <path fill="#ffcc62" d="M239 114q2 15 16 17-14 3-16 18-1-15-14-18 13-2 14-17Z"/>
+          <g stroke-linecap="round" stroke-linejoin="round" transform="translate(-6 0)">
+            <path stroke="#fff3c3" stroke-width="2.5" d="M25 50q-5 7 0 14m42-14q5 7 0 14"/>
+            <path stroke="#5b9ee6" stroke-width="3" d="M45 31l-5 8m7-8 5 8"/>
+            <path fill="#5b9ee6" d="M46 30c-7-7-14-3-10 3 3 3 7 1 10-3Zm0 0c7-7 14-3 10 3-3 3-7 1-10-3Z"/>
+            <path fill="#f2b445" stroke="#123536" stroke-width="3" d="M46 35c-8 0-10 8-10 15 0 4-3 6-5 8h30c-2-2-5-4-5-8 0-7-2-15-10-15Z"/>
+            <path stroke="#fff1b8" stroke-width="2" d="M41 43q-1 4-1 9"/>
+            <circle fill="#123536" cx="46" cy="62" r="3.5"/>
+          </g>
+        </svg>
+        <strong>Clover Court</strong>
+        <em>The Supper Bell</em>
+        <small>The supper bell has gone quiet. Start by the bakery door.</small>
+        <noscript>This game needs JavaScript. Turn it on for this page, then reload.</noscript>
+        <progress aria-label="Loading the court" max="1"></progress>
+        <output aria-hidden="true"></output>
+        <a href="" hidden></a>
+      </div>
+    </main>
+  </body>
+</html>
